@@ -1,0 +1,6 @@
+a=int(input())
+b=a+3
+c=a*2-5
+p=b%10
+p+=c//10*10
+print(p)
